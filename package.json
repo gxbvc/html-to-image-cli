@@ -1,0 +1,15 @@
+{
+  "name": "html-to-image-cli",
+  "version": "1.0.0",
+  "description": "Convert HTML files to images using Puppeteer",
+  "main": "html-to-image.js",
+  "bin": {
+    "html-to-image": "./html-to-image.js"
+  },
+  "keywords": [],
+  "author": "Christian Genco",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^24.37.5"
+  }
+}
